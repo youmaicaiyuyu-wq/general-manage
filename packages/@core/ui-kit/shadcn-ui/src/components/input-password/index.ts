@@ -1,1 +1,1 @@
-export { default as VbenInputPassword } from './input-password.vue';
+export { default as GeneralInputPassword } from './input-password.vue';

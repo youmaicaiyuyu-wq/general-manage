@@ -1,9 +1,9 @@
 <script lang="ts" setup>
-import { Maximize, Minimize } from '@vben-core/icons';
+import { Maximize, Minimize } from '@general-core/icons';
 
 import { useFullscreen } from '@vueuse/core';
 
-import { VbenIconButton } from '../button';
+import { GeneralIconButton } from '../button';
 
 defineOptions({ name: 'FullScreen' });
 
@@ -21,11 +21,11 @@ isFullscreen.value = !!(
 );
 </script>
 <template>
-  <VbenIconButton
+  <GeneralIconButton
     class="hover:animate-[shrink_0.3s_ease-in-out]"
     @click="toggle"
   >
     <Minimize v-if="isFullscreen" class="size-4 text-foreground" />
     <Maximize v-else class="size-4 text-foreground" />
-  </VbenIconButton>
+  </GeneralIconButton>
 </template>

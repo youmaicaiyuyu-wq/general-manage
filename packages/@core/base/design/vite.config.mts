@@ -1,4 +1,4 @@
-import { defineConfig } from '@vben/vite-config';
+import { defineConfig } from '@general/vite-config';
 
 export default defineConfig(async () => {
   return {

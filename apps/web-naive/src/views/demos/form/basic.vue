@@ -1,15 +1,15 @@
 <script lang="ts" setup>
-import { Page, useVbenModal } from '@vben/common-ui';
+import { Page, useGeneralModal } from '@general/common-ui';
 
 import { NButton, NCard, useMessage } from 'naive-ui';
 
-import { useVbenForm } from '#/adapter/form';
+import { useGeneralForm } from '#/adapter/form';
 import { getAllMenusApi } from '#/api';
 
 import modalDemo from './modal.vue';
 
 const message = useMessage();
-const [Form, formApi] = useVbenForm({
+const [Form, formApi] = useGeneralForm({
   commonConfig: {
     // 所有表单项
     componentProps: {
@@ -146,7 +146,7 @@ function setFormValues() {
   });
 }
 
-const [Modal, modalApi] = useVbenModal({
+const [Modal, modalApi] = useGeneralModal({
   connectedComponent: modalDemo,
 });
 </script>

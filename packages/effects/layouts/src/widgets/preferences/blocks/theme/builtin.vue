@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import type { BuiltinThemePreset } from '@vben/preferences';
-import type { BuiltinThemeType } from '@vben/types';
+import type { BuiltinThemePreset } from '@general/preferences';
+import type { BuiltinThemeType } from '@general/types';
 
 import { computed, ref, watch } from 'vue';
 
-import { UserRoundPen } from '@vben/icons';
-import { $t } from '@vben/locales';
-import { BUILT_IN_THEME_PRESETS } from '@vben/preferences';
-import { convertToHsl, TinyColor } from '@vben/utils';
+import { UserRoundPen } from '@general/icons';
+import { $t } from '@general/locales';
+import { BUILT_IN_THEME_PRESETS } from '@general/preferences';
+import { convertToHsl, TinyColor } from '@general/utils';
 
 import { useThrottleFn } from '@vueuse/core';
 

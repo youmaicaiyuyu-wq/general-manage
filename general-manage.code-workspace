@@ -1,0 +1,160 @@
+{
+  "folders": [
+    {
+      "name": "@general/web-naive",
+      "path": "apps/web-naive",
+    },
+    {
+      "name": "@general/web-tdesign",
+      "path": "apps/web-tdesign",
+    },
+    {
+      "name": "@general/docs",
+      "path": "docs",
+    },
+    {
+      "name": "@general/commitlint-config",
+      "path": "internal/lint-configs/commitlint-config",
+    },
+    {
+      "name": "@general/eslint-config",
+      "path": "internal/lint-configs/eslint-config",
+    },
+    {
+      "name": "@general/prettier-config",
+      "path": "internal/lint-configs/prettier-config",
+    },
+    {
+      "name": "@general/stylelint-config",
+      "path": "internal/lint-configs/stylelint-config",
+    },
+    {
+      "name": "@general/node-utils",
+      "path": "internal/node-utils",
+    },
+    {
+      "name": "@general/tailwind-config",
+      "path": "internal/tailwind-config",
+    },
+    {
+      "name": "@general/tsconfig",
+      "path": "internal/tsconfig",
+    },
+    {
+      "name": "@general/vite-config",
+      "path": "internal/vite-config",
+    },
+    {
+      "name": "@general-core/design",
+      "path": "packages/@core/base/design",
+    },
+    {
+      "name": "@general-core/icons",
+      "path": "packages/@core/base/icons",
+    },
+    {
+      "name": "@general-core/shared",
+      "path": "packages/@core/base/shared",
+    },
+    {
+      "name": "@general-core/typings",
+      "path": "packages/@core/base/typings",
+    },
+    {
+      "name": "@general-core/composables",
+      "path": "packages/@core/composables",
+    },
+    {
+      "name": "@general-core/preferences",
+      "path": "packages/@core/preferences",
+    },
+    {
+      "name": "@general-core/form-ui",
+      "path": "packages/@core/ui-kit/form-ui",
+    },
+    {
+      "name": "@general-core/layout-ui",
+      "path": "packages/@core/ui-kit/layout-ui",
+    },
+    {
+      "name": "@general-core/menu-ui",
+      "path": "packages/@core/ui-kit/menu-ui",
+    },
+    {
+      "name": "@general-core/popup-ui",
+      "path": "packages/@core/ui-kit/popup-ui",
+    },
+    {
+      "name": "@general-core/shadcn-ui",
+      "path": "packages/@core/ui-kit/shadcn-ui",
+    },
+    {
+      "name": "@general-core/tabs-ui",
+      "path": "packages/@core/ui-kit/tabs-ui",
+    },
+    {
+      "name": "@general/constants",
+      "path": "packages/constants",
+    },
+    {
+      "name": "@general/access",
+      "path": "packages/effects/access",
+    },
+    {
+      "name": "@general/common-ui",
+      "path": "packages/effects/common-ui",
+    },
+    {
+      "name": "@general/hooks",
+      "path": "packages/effects/hooks",
+    },
+    {
+      "name": "@general/layouts",
+      "path": "packages/effects/layouts",
+    },
+    {
+      "name": "@general/plugins",
+      "path": "packages/effects/plugins",
+    },
+    {
+      "name": "@general/request",
+      "path": "packages/effects/request",
+    },
+    {
+      "name": "@general/icons",
+      "path": "packages/icons",
+    },
+    {
+      "name": "@general/locales",
+      "path": "packages/locales",
+    },
+    {
+      "name": "@general/preferences",
+      "path": "packages/preferences",
+    },
+    {
+      "name": "@general/stores",
+      "path": "packages/stores",
+    },
+    {
+      "name": "@general/styles",
+      "path": "packages/styles",
+    },
+    {
+      "name": "@general/types",
+      "path": "packages/types",
+    },
+    {
+      "name": "@general/utils",
+      "path": "packages/utils",
+    },
+    {
+      "name": "@general/turbo-run",
+      "path": "scripts/turbo-run",
+    },
+    {
+      "name": "@general/vsh",
+      "path": "scripts/vsh",
+    },
+  ],
+}

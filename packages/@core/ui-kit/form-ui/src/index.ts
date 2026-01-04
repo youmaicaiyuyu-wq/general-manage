@@ -1,12 +1,12 @@
-export { setupVbenForm } from './config';
+export { setupGeneralForm } from './config';
 
 export type {
   BaseFormComponentType,
   ExtendedFormApi,
-  VbenFormProps,
-  FormSchema as VbenFormSchema,
+  GeneralFormProps,
+  FormSchema as GeneralFormSchema,
 } from './types';
 
-export * from './use-vben-form';
-// export { default as VbenForm } from './vben-form.vue';
+export * from './use-general-form';
+// export { default as GeneralForm } from './general-form.vue';
 export * as z from 'zod';

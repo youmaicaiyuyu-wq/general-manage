@@ -3,8 +3,8 @@ import type { GlobalThemeOverrides } from 'naive-ui';
 
 import { computed } from 'vue';
 
-import { useNaiveDesignTokens } from '@vben/hooks';
-import { preferences } from '@vben/preferences';
+import { useNaiveDesignTokens } from '@general/hooks';
+import { preferences } from '@general/preferences';
 
 import {
   darkTheme,

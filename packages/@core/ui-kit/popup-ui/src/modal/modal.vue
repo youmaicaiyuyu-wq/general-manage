@@ -16,8 +16,8 @@ import {
   useIsMobile,
   usePriorityValues,
   useSimpleLocale,
-} from '@vben-core/composables';
-import { Expand, Shrink } from '@vben-core/icons';
+} from '@general-core/composables';
+import { Expand, Shrink } from '@general-core/icons';
 import {
   Dialog,
   DialogContent,
@@ -25,15 +25,15 @@ import {
   DialogFooter,
   DialogHeader,
   DialogTitle,
-  VbenButton,
-  VbenHelpTooltip,
-  VbenIconButton,
-  VbenLoading,
+  GeneralButton,
+  GeneralHelpTooltip,
+  GeneralIconButton,
+  GeneralLoading,
   VisuallyHidden,
-} from '@vben-core/shadcn-ui';
-import { ELEMENT_ID_MAIN_CONTENT } from '@vben-core/shared/constants';
-import { globalShareState } from '@vben-core/shared/global-state';
-import { cn } from '@vben-core/shared/utils';
+} from '@general-core/shadcn-ui';
+import { ELEMENT_ID_MAIN_CONTENT } from '@general-core/shared/constants';
+import { globalShareState } from '@general-core/shared/global-state';
+import { cn } from '@general-core/shared/utils';
 
 import { useModalDraggable } from './use-modal-draggable';
 
@@ -289,9 +289,9 @@ function handleClosed() {
             {{ title }}
 
             <slot v-if="titleTooltip" name="titleTooltip">
-              <VbenHelpTooltip trigger-class="pb-1">
+              <GeneralHelpTooltip trigger-class="pb-1">
                 {{ titleTooltip }}
-              </VbenHelpTooltip>
+              </GeneralHelpTooltip>
             </slot>
           </slot>
         </DialogTitle>
@@ -315,15 +315,15 @@ function handleClosed() {
       >
         <slot></slot>
       </div>
-      <VbenLoading v-if="showLoading || submitting" spinning />
-      <VbenIconButton
+      <GeneralLoading v-if="showLoading || submitting" spinning />
+      <GeneralIconButton
         v-if="fullscreenButton"
         class="flex-center absolute right-10 top-3 hidden size-6 rounded-full px-1 text-lg text-foreground/80 opacity-70 transition-opacity hover:bg-accent hover:text-accent-foreground hover:opacity-100 focus:outline-none disabled:pointer-events-none sm:block"
         @click="handleFullscreen"
       >
         <Shrink v-if="fullscreen" class="size-3.5" />
         <Expand v-else class="size-3.5" />
-      </VbenIconButton>
+      </GeneralIconButton>
 
       <DialogFooter
         v-if="showFooter"
@@ -341,7 +341,7 @@ function handleClosed() {
         <slot name="prepend-footer"></slot>
         <slot name="footer">
           <component
-            :is="components.DefaultButton || VbenButton"
+            :is="components.DefaultButton || GeneralButton"
             v-if="showCancelButton"
             variant="ghost"
             :disabled="submitting"
@@ -353,7 +353,7 @@ function handleClosed() {
           </component>
           <slot name="center-footer"></slot>
           <component
-            :is="components.PrimaryButton || VbenButton"
+            :is="components.PrimaryButton || GeneralButton"
             v-if="showConfirmButton"
             :disabled="confirmDisabled"
             :loading="confirmLoading || submitting"

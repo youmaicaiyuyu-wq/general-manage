@@ -1,15 +1,15 @@
 import type {
-  VbenFormSchema as FormSchema,
-  VbenFormProps,
-} from '@vben/common-ui';
+  GeneralFormSchema as FormSchema,
+  GeneralFormProps,
+} from '@general/common-ui';
 
 import type { ComponentType } from './component';
 
-import { setupVbenForm, useVbenForm as useForm, z } from '@vben/common-ui';
-import { $t } from '@vben/locales';
+import { setupGeneralForm, useGeneralForm as useForm, z } from '@general/common-ui';
+import { $t } from '@general/locales';
 
-async function initSetupVbenForm() {
-  setupVbenForm<ComponentType>({
+async function initSetupGeneralForm() {
+  setupGeneralForm<ComponentType>({
     config: {
       // tdesign组件库默认都是 v-model:value
       baseModelPropName: 'value',
@@ -41,9 +41,9 @@ async function initSetupVbenForm() {
   });
 }
 
-const useVbenForm = useForm<ComponentType>;
+const useGeneralForm = useForm<ComponentType>;
 
-export { initSetupVbenForm, useVbenForm, z };
+export { initSetupGeneralForm, useGeneralForm, z };
 
-export type VbenFormSchema = FormSchema<ComponentType>;
-export type { VbenFormProps };
+export type GeneralFormSchema = FormSchema<ComponentType>;
+export type { GeneralFormProps };

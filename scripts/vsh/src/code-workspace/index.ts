@@ -11,9 +11,9 @@ import {
   outputJSON,
   prettierFormat,
   toPosixPath,
-} from '@vben/node-utils';
+} from '@general/node-utils';
 
-const CODE_WORKSPACE_FILE = join('vben-admin.code-workspace');
+const CODE_WORKSPACE_FILE = join('general-manage.code-workspace');
 
 interface CodeWorkspaceCommandOptions {
   autoCommit?: boolean;

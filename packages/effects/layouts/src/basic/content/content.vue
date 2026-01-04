@@ -8,8 +8,8 @@ import type {
 import { computed } from 'vue';
 import { RouterView } from 'vue-router';
 
-import { preferences, usePreferences } from '@vben/preferences';
-import { getTabKey, storeToRefs, useTabbarStore } from '@vben/stores';
+import { preferences, usePreferences } from '@general/preferences';
+import { getTabKey, storeToRefs, useTabbarStore } from '@general/stores';
 
 import { IFrameRouterView } from '../../iframe';
 

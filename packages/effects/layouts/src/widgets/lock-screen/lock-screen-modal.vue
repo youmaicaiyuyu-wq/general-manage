@@ -1,13 +1,13 @@
 <script setup lang="ts">
-import type { Recordable } from '@vben/types';
+import type { Recordable } from '@general/types';
 
 import { computed, reactive } from 'vue';
 
-import { $t } from '@vben/locales';
+import { $t } from '@general/locales';
 
-import { useVbenForm, z } from '@vben-core/form-ui';
-import { useVbenModal } from '@vben-core/popup-ui';
-import { VbenAvatar, VbenButton } from '@vben-core/shadcn-ui';
+import { useGeneralForm, z } from '@general-core/form-ui';
+import { useGeneralModal } from '@general-core/popup-ui';
+import { GeneralAvatar, GeneralButton } from '@general-core/shadcn-ui';
 
 interface Props {
   avatar?: string;
@@ -28,7 +28,7 @@ const emit = defineEmits<{
 }>();
 
 const [Form, { resetForm, validate, getValues, getFieldComponentRef }] =
-  useVbenForm(
+  useGeneralForm(
     reactive({
       commonConfig: {
         hideLabel: true,
@@ -36,7 +36,7 @@ const [Form, { resetForm, validate, getValues, getFieldComponentRef }] =
       },
       schema: computed(() => [
         {
-          component: 'VbenInputPassword' as const,
+          component: 'GeneralInputPassword' as const,
           componentProps: {
             placeholder: $t('ui.widgets.lockScreen.placeholder'),
           },
@@ -52,7 +52,7 @@ const [Form, { resetForm, validate, getValues, getFieldComponentRef }] =
     }),
   );
 
-const [Modal] = useVbenModal({
+const [Modal] = useGeneralModal({
   onConfirm() {
     handleSubmit();
   },
@@ -91,7 +91,7 @@ async function handleSubmit() {
     >
       <div class="w-full">
         <div class="ml-2 flex w-full flex-col items-center">
-          <VbenAvatar
+          <GeneralAvatar
             :src="avatar"
             class="size-20"
             dot-class="bottom-0 right-1 border-2 size-4 bg-green-500"
@@ -101,9 +101,9 @@ async function handleSubmit() {
           </div>
         </div>
         <Form />
-        <VbenButton class="mt-1 w-full" @click="handleSubmit">
+        <GeneralButton class="mt-1 w-full" @click="handleSubmit">
           {{ $t('ui.widgets.lockScreen.screenButton') }}
-        </VbenButton>
+        </GeneralButton>
       </div>
     </div>
   </Modal>

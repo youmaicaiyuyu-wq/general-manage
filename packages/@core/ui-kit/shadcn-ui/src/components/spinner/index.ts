@@ -1,2 +1,2 @@
-export { default as VbenLoading } from './loading.vue';
-export { default as VbenSpinner } from './spinner.vue';
+export { default as GeneralLoading } from './loading.vue';
+export { default as GeneralSpinner } from './spinner.vue';

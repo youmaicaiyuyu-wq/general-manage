@@ -1,18 +1,18 @@
 import type { Component } from 'vue';
 
-import type { BaseFormComponentType } from '@vben/common-ui';
-import type { Recordable } from '@vben/types';
+import type { BaseFormComponentType } from '@general/common-ui';
+import type { Recordable } from '@general/types';
 
 import { defineAsyncComponent, defineComponent, h, ref } from 'vue';
 
-import { ApiComponent, globalShareState, IconPicker } from '@vben/common-ui';
-import { $t } from '@vben/locales';
+import { ApiComponent, globalShareState, IconPicker } from '@general/common-ui';
+import { $t } from '@general/locales';
 
 import { notification } from '#/adapter/tdesign';
 
 /**
  * 通用组件共同的使用的基础组件，原先放在 adapter/form 内部，限制了使用范围，这里提取出来，方便其他地方使用
- * 可用于 vben-form、vben-modal、vben-drawer 等组件使用,
+ * 可用于 general-form、general-modal、general-drawer 等组件使用,
  */
 
 const AutoComplete = defineAsyncComponent(

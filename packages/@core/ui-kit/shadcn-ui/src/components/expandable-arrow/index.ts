@@ -1,1 +1,1 @@
-export { default as VbenExpandableArrow } from './expandable-arrow.vue';
+export { default as GeneralExpandableArrow } from './expandable-arrow.vue';

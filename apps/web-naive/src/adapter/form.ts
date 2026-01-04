@@ -1,15 +1,15 @@
 import type {
-  VbenFormSchema as FormSchema,
-  VbenFormProps,
-} from '@vben/common-ui';
+  GeneralFormSchema as FormSchema,
+  GeneralFormProps,
+} from '@general/common-ui';
 
 import type { ComponentType } from './component';
 
-import { setupVbenForm, useVbenForm as useForm, z } from '@vben/common-ui';
-import { $t } from '@vben/locales';
+import { setupGeneralForm, useGeneralForm as useForm, z } from '@general/common-ui';
+import { $t } from '@general/locales';
 
-async function initSetupVbenForm() {
-  setupVbenForm<ComponentType>({
+async function initSetupGeneralForm() {
+  setupGeneralForm<ComponentType>({
     config: {
       // naive-ui组件的空值为null,不能是undefined，否则重置表单时不生效
       emptyStateValue: null,
@@ -37,9 +37,9 @@ async function initSetupVbenForm() {
   });
 }
 
-const useVbenForm = useForm<ComponentType>;
+const useGeneralForm = useForm<ComponentType>;
 
-export { initSetupVbenForm, useVbenForm, z };
+export { initSetupGeneralForm, useGeneralForm, z };
 
-export type VbenFormSchema = FormSchema<ComponentType>;
-export type { VbenFormProps };
+export type GeneralFormSchema = FormSchema<ComponentType>;
+export type { GeneralFormProps };

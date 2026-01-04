@@ -1,12 +1,12 @@
 {
-  "name": "@vben/vite-config",
+  "name": "@general/vite-config",
   "version": "5.5.9",
   "private": true,
-  "homepage": "https://github.com/vbenjs/vue-vben-admin",
-  "bugs": "https://github.com/vbenjs/vue-vben-admin/issues",
+  "homepage": "https://github.com/generaljs/vue-general-manage",
+  "bugs": "https://github.com/generaljs/vue-general-manage/issues",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vbenjs/vue-vben-admin.git",
+    "url": "git+https://github.com/generaljs/vue-general-manage.git",
     "directory": "internal/vite-config"
   },
   "license": "MIT",
@@ -42,7 +42,7 @@
     "@pnpm/workspace.read-manifest": "catalog:",
     "@types/archiver": "catalog:",
     "@types/html-minifier-terser": "catalog:",
-    "@vben/node-utils": "workspace:*",
+    "@general/node-utils": "workspace:*",
     "@vitejs/plugin-vue": "catalog:",
     "@vitejs/plugin-vue-jsx": "catalog:",
     "dayjs": "catalog:",

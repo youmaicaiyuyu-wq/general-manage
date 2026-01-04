@@ -1,5 +1,5 @@
 export type * from './button';
-export { default as VbenButtonGroup } from './button-group.vue';
-export { default as VbenButton } from './button.vue';
-export { default as VbenCheckButtonGroup } from './check-button-group.vue';
-export { default as VbenIconButton } from './icon-button.vue';
+export { default as GeneralButtonGroup } from './button-group.vue';
+export { default as GeneralButton } from './button.vue';
+export { default as GeneralCheckButtonGroup } from './check-button-group.vue';
+export { default as GeneralIconButton } from './icon-button.vue';

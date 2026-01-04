@@ -1,6 +1,6 @@
-import type { IconifyIconStructure } from '@vben-core/icons';
+import type { IconifyIconStructure } from '@general-core/icons';
 
-import { addIcon } from '@vben-core/icons';
+import { addIcon } from '@general-core/icons';
 
 let loaded = false;
 if (!loaded) {

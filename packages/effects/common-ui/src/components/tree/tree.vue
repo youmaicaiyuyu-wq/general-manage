@@ -1,20 +1,20 @@
 <script setup lang="ts">
-import type { TreeProps } from '@vben-core/shadcn-ui';
+import type { TreeProps } from '@general-core/shadcn-ui';
 
-import { Inbox } from '@vben/icons';
-import { $t } from '@vben/locales';
+import { Inbox } from '@general/icons';
+import { $t } from '@general/locales';
 
-import { treePropsDefaults, VbenTree } from '@vben-core/shadcn-ui';
+import { treePropsDefaults, GeneralTree } from '@general-core/shadcn-ui';
 
 const props = withDefaults(defineProps<TreeProps>(), treePropsDefaults());
 </script>
 
 <template>
-  <VbenTree v-if="props.treeData?.length > 0" v-bind="props">
+  <GeneralTree v-if="props.treeData?.length > 0" v-bind="props">
     <template v-for="(_, key) in $slots" :key="key" #[key]="slotProps">
       <slot :name="key" v-bind="slotProps"> </slot>
     </template>
-  </VbenTree>
+  </GeneralTree>
   <div
     v-else
     class="flex-col-center text-muted-foreground cursor-pointer rounded-lg border p-10 text-sm font-medium"

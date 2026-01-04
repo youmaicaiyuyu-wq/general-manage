@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import type { SupportedLanguagesType } from '@vben/locales';
+import type { SupportedLanguagesType } from '@general/locales';
 import type {
   BreadcrumbStyleType,
   BuiltinThemeType,
@@ -10,28 +10,28 @@ import type {
   NavigationStyleType,
   PreferencesButtonPositionType,
   ThemeModeType,
-} from '@vben/types';
+} from '@general/types';
 
-import type { SegmentedItem } from '@vben-core/shadcn-ui';
+import type { SegmentedItem } from '@general-core/shadcn-ui';
 
 import { computed, ref } from 'vue';
 
-import { Copy, Pin, PinOff, RotateCw } from '@vben/icons';
-import { $t, loadLocaleMessages } from '@vben/locales';
+import { Copy, Pin, PinOff, RotateCw } from '@general/icons';
+import { $t, loadLocaleMessages } from '@general/locales';
 import {
   clearPreferencesCache,
   preferences,
   resetPreferences,
   usePreferences,
-} from '@vben/preferences';
+} from '@general/preferences';
 
-import { useVbenDrawer } from '@vben-core/popup-ui';
+import { useGeneralDrawer } from '@general-core/popup-ui';
 import {
-  VbenButton,
-  VbenIconButton,
-  VbenSegmented,
-} from '@vben-core/shadcn-ui';
-import { globalShareState } from '@vben-core/shared/global-state';
+  GeneralButton,
+  GeneralIconButton,
+  GeneralSegmented,
+} from '@general-core/shadcn-ui';
+import { globalShareState } from '@general-core/shared/global-state';
 
 import { useClipboard } from '@vueuse/core';
 
@@ -183,7 +183,7 @@ const {
 } = usePreferences();
 const { copy } = useClipboard({ legacy: true });
 
-const [Drawer] = useVbenDrawer();
+const [Drawer] = useGeneralDrawer();
 
 const activeTab = ref('appearance');
 
@@ -250,7 +250,7 @@ async function handleReset() {
     >
       <template #extra>
         <div class="flex items-center">
-          <VbenIconButton
+          <GeneralIconButton
             :disabled="!diffPreference"
             :tooltip="$t('preferences.resetTip')"
             class="relative"
@@ -261,8 +261,8 @@ async function handleReset() {
               class="bg-primary absolute right-0.5 top-0.5 h-2 w-2 rounded"
             ></span>
             <RotateCw class="size-4" />
-          </VbenIconButton>
-          <VbenIconButton
+          </GeneralIconButton>
+          <GeneralIconButton
             :tooltip="
               appEnableStickyPreferencesNavigationBar
                 ? $t('preferences.disableStickyPreferencesNavigationBar')
@@ -280,12 +280,12 @@ async function handleReset() {
               class="size-4"
             />
             <Pin v-else class="size-4" />
-          </VbenIconButton>
+          </GeneralIconButton>
         </div>
       </template>
 
       <div>
-        <VbenSegmented
+        <GeneralSegmented
           v-model="activeTab"
           :tabs="tabs"
           :class="{
@@ -456,11 +456,11 @@ async function handleReset() {
               />
             </Block>
           </template>
-        </VbenSegmented>
+        </GeneralSegmented>
       </div>
 
       <template #footer>
-        <VbenButton
+        <GeneralButton
           :disabled="!diffPreference"
           class="mx-4 w-full"
           size="sm"
@@ -469,8 +469,8 @@ async function handleReset() {
         >
           <Copy class="mr-2 size-3" />
           {{ $t('preferences.copyPreferences') }}
-        </VbenButton>
-        <VbenButton
+        </GeneralButton>
+        <GeneralButton
           :disabled="!diffPreference"
           class="mr-4 w-full"
           size="sm"
@@ -478,7 +478,7 @@ async function handleReset() {
           @click="handleClearCache"
         >
           {{ $t('preferences.clearAndLogout') }}
-        </VbenButton>
+        </GeneralButton>
       </template>
     </Drawer>
   </div>

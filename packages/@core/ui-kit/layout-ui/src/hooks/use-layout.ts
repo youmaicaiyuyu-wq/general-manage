@@ -1,10 +1,10 @@
-import type { LayoutType } from '@vben-core/typings';
+import type { LayoutType } from '@general-core/typings';
 
-import type { VbenLayoutProps } from '../vben-layout';
+import type { GeneralLayoutProps } from '../general-layout';
 
 import { computed } from 'vue';
 
-export function useLayout(props: VbenLayoutProps) {
+export function useLayout(props: GeneralLayoutProps) {
   const currentLayout = computed(() =>
     props.isMobile ? 'sidebar-nav' : (props.layout as LayoutType),
   );

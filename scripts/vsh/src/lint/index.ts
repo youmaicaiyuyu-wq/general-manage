@@ -1,6 +1,6 @@
 import type { CAC } from 'cac';
 
-import { execaCommand } from '@vben/node-utils';
+import { execaCommand } from '@general/node-utils';
 
 interface LintCommandOptions {
   /**

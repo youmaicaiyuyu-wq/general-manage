@@ -1,20 +1,20 @@
 <script lang="ts" setup>
 import type { Arrayable } from '@vueuse/core';
 
-import type { ValueType, VbenButtonGroupProps } from './button';
+import type { ValueType, GeneralButtonGroupProps } from './button';
 
 import { computed, ref, watch } from 'vue';
 
-import { Circle, CircleCheckBig, LoaderCircle } from '@vben-core/icons';
-import { cn, isFunction } from '@vben-core/shared/utils';
+import { Circle, CircleCheckBig, LoaderCircle } from '@general-core/icons';
+import { cn, isFunction } from '@general-core/shared/utils';
 
 import { objectOmit } from '@vueuse/core';
 
-import { VbenRenderContent } from '../render-content';
-import VbenButtonGroup from './button-group.vue';
+import { GeneralRenderContent } from '../render-content';
+import GeneralButtonGroup from './button-group.vue';
 import Button from './button.vue';
 
-const props = withDefaults(defineProps<VbenButtonGroupProps>(), {
+const props = withDefaults(defineProps<GeneralButtonGroupProps>(), {
   gap: 0,
   multiple: false,
   showIcon: true,
@@ -105,10 +105,10 @@ async function onBtnClick(value: ValueType) {
 }
 </script>
 <template>
-  <VbenButtonGroup
+  <GeneralButtonGroup
     :size="props.size"
     :gap="props.gap"
-    class="vben-check-button-group"
+    class="general-check-button-group"
   >
     <Button
       v-for="(btn, index) in props.options"
@@ -139,13 +139,13 @@ async function onBtnClick(value: ValueType) {
         </slot>
       </div>
       <slot name="option" :label="btn.label" :value="btn.value" :data="btn">
-        <VbenRenderContent :content="btn.label" />
+        <GeneralRenderContent :content="btn.label" />
       </slot>
     </Button>
-  </VbenButtonGroup>
+  </GeneralButtonGroup>
 </template>
 <style lang="scss" scoped>
-.vben-check-button-group {
+.general-check-button-group {
   display: flex;
   flex-wrap: wrap;
 

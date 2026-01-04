@@ -1,5 +1,5 @@
-import { createIconifyIcon } from '@vben-core/icons';
+import { createIconifyIcon } from '@general-core/icons';
 
-export * from '@vben-core/icons';
+export * from '@general-core/icons';
 
 export const MdiKeyboardEsc = createIconifyIcon('mdi:keyboard-esc');

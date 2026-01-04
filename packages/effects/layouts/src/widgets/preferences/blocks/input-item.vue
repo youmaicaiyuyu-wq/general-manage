@@ -1,11 +1,11 @@
 <script setup lang="ts">
-import type { SelectOption } from '@vben/types';
+import type { SelectOption } from '@general/types';
 
 import { useSlots } from 'vue';
 
-import { CircleHelp, CircleX } from '@vben/icons';
+import { CircleHelp, CircleX } from '@general/icons';
 
-import { Input, VbenTooltip } from '@vben-core/shadcn-ui';
+import { Input, GeneralTooltip } from '@general-core/shadcn-ui';
 
 defineOptions({
   name: 'PreferenceSelectItem',
@@ -40,12 +40,12 @@ const slots = useSlots();
     <span class="flex items-center text-sm">
       <slot></slot>
 
-      <VbenTooltip v-if="slots.tip" side="bottom">
+      <GeneralTooltip v-if="slots.tip" side="bottom">
         <template #trigger>
           <CircleHelp class="ml-1 size-3 cursor-help" />
         </template>
         <slot name="tip"></slot>
-      </VbenTooltip>
+      </GeneralTooltip>
     </span>
     <div class="relative">
       <Input

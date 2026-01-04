@@ -1,20 +1,20 @@
 <script setup lang="ts">
-import type { VbenFormSchema } from '#/adapter/form';
+import type { GeneralFormSchema } from '#/adapter/form';
 
 import { computed, ref } from 'vue';
 
-import { ProfilePasswordSetting, z } from '@vben/common-ui';
+import { ProfilePasswordSetting, z } from '@general/common-ui';
 
 import { message } from '#/adapter/naive';
 
 const profilePasswordSettingRef = ref();
 
-const formSchema = computed((): VbenFormSchema[] => {
+const formSchema = computed((): GeneralFormSchema[] => {
   return [
     {
       fieldName: 'oldPassword',
       label: '旧密码',
-      component: 'VbenInputPassword',
+      component: 'GeneralInputPassword',
       componentProps: {
         placeholder: '请输入旧密码',
       },
@@ -22,7 +22,7 @@ const formSchema = computed((): VbenFormSchema[] => {
     {
       fieldName: 'newPassword',
       label: '新密码',
-      component: 'VbenInputPassword',
+      component: 'GeneralInputPassword',
       componentProps: {
         passwordStrength: true,
         placeholder: '请输入新密码',
@@ -31,7 +31,7 @@ const formSchema = computed((): VbenFormSchema[] => {
     {
       fieldName: 'confirmPassword',
       label: '确认密码',
-      component: 'VbenInputPassword',
+      component: 'GeneralInputPassword',
       componentProps: {
         passwordStrength: true,
         placeholder: '请再次输入新密码',

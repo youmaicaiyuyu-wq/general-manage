@@ -5,7 +5,7 @@ import { defineConfig } from 'vitepress';
 import { version } from '../../../package.json';
 
 export const en = defineConfig({
-  description: 'Vben Admin & Enterprise level management system framework',
+  description: 'General Manage & Enterprise level management system framework',
   lang: 'en-US',
   themeConfig: {
     darkModeSwitchLabel: 'Theme',
@@ -16,11 +16,11 @@ export const en = defineConfig({
     },
     editLink: {
       pattern:
-        'https://github.com/vbenjs/vue-vben-admin/edit/main/docs/src/:path',
+        'https://github.com/generaljs/vue-general-manage/edit/main/docs/src/:path',
       text: 'Edit this page on GitHub',
     },
     footer: {
-      copyright: `Copyright © 2020-${new Date().getFullYear()} Vben`,
+      copyright: `Copyright © 2020-${new Date().getFullYear()} General`,
       message: 'Released under the MIT License.',
     },
     langMenuLabel: 'Language',
@@ -54,8 +54,8 @@ function sidebarGuide(): DefaultTheme.SidebarItem[] {
       text: 'Introduction',
       items: [
         {
-          link: 'introduction/vben',
-          text: 'About Vben Admin',
+          link: 'introduction/general',
+          text: 'About General Manage',
         },
         {
           link: 'introduction/why',
@@ -140,7 +140,7 @@ function nav(): DefaultTheme.NavItem[] {
       items: [
         {
           activeMatch: '^/en/guide/',
-          link: '/en/guide/introduction/vben',
+          link: '/en/guide/introduction/general',
           text: 'Guide',
         },
         // {
@@ -163,22 +163,22 @@ function nav(): DefaultTheme.NavItem[] {
       text: 'Demo',
       items: [
         {
-          text: 'Vben Admin',
+          text: 'General Manage',
           items: [
             {
-              link: 'https://www.vben.pro',
+              link: 'https://www.general.pro',
               text: 'Demo Version',
             },
             {
-              link: 'https://ant.vben.pro',
+              link: 'https://ant.general.pro',
               text: 'Ant Design Vue Version',
             },
             {
-              link: 'https://naive.vben.pro',
+              link: 'https://naive.general.pro',
               text: 'Naive Version',
             },
             {
-              link: 'https://ele.vben.pro',
+              link: 'https://ele.general.pro',
               text: 'Element Plus Version',
             },
           ],
@@ -187,8 +187,8 @@ function nav(): DefaultTheme.NavItem[] {
           text: 'Others',
           items: [
             {
-              link: 'https://vben.vvbin.cn',
-              text: 'Vben Admin 2.x',
+              link: 'https://general.vvbin.cn',
+              text: 'General Manage 2.x',
             },
           ],
         },
@@ -198,15 +198,15 @@ function nav(): DefaultTheme.NavItem[] {
       text: version,
       items: [
         {
-          link: 'https://github.com/vbenjs/vue-vben-admin/releases',
+          link: 'https://github.com/generaljs/vue-general-manage/releases',
           text: 'Changelog',
         },
         {
-          link: 'https://github.com/orgs/vbenjs/projects/5',
+          link: 'https://github.com/orgs/generaljs/projects/5',
           text: 'Roadmap',
         },
         {
-          link: 'https://github.com/vbenjs/vue-vben-admin/blob/main/.github/contributing.md',
+          link: 'https://github.com/generaljs/vue-general-manage/blob/main/.github/contributing.md',
           text: 'Contribution',
         },
       ],

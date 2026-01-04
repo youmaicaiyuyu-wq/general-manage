@@ -1,15 +1,15 @@
 <script setup lang="ts">
-import type { Recordable } from '@vben/types';
+import type { Recordable } from '@general/types';
 
-import type { VbenFormSchema } from '@vben-core/form-ui';
+import type { GeneralFormSchema } from '@general-core/form-ui';
 
 import { computed, reactive } from 'vue';
 
-import { useVbenForm } from '@vben-core/form-ui';
-import { VbenButton } from '@vben-core/shadcn-ui';
+import { useGeneralForm } from '@general-core/form-ui';
+import { GeneralButton } from '@general-core/shadcn-ui';
 
 interface Props {
-  formSchema?: VbenFormSchema[];
+  formSchema?: GeneralFormSchema[];
 }
 
 const props = withDefaults(defineProps<Props>(), {
@@ -20,7 +20,7 @@ const emit = defineEmits<{
   submit: [Recordable<any>];
 }>();
 
-const [Form, formApi] = useVbenForm(
+const [Form, formApi] = useGeneralForm(
   reactive({
     commonConfig: {
       // 所有表单项
@@ -49,8 +49,8 @@ defineExpose({
 <template>
   <div>
     <Form />
-    <VbenButton type="submit" class="mt-4" @click="handleSubmit">
+    <GeneralButton type="submit" class="mt-4" @click="handleSubmit">
       更新密码
-    </VbenButton>
+    </GeneralButton>
   </div>
 </template>

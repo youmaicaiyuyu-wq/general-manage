@@ -1,2 +1,2 @@
-export type * from './vben-layout';
-export { default as VbenAdminLayout } from './vben-layout.vue';
+export type * from './general-layout';
+export { default as GeneralManageLayout } from './general-layout.vue';

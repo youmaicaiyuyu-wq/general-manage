@@ -2,14 +2,14 @@
 import type { Arrayable } from '@vueuse/core';
 import type { FlattenedItem } from 'reka-ui';
 
-import type { ClassType, Recordable } from '@vben-core/typings';
+import type { ClassType, Recordable } from '@general-core/typings';
 
 import type { TreeProps } from './types';
 
 import { onMounted, ref, watchEffect } from 'vue';
 
-import { ChevronRight, IconifyIcon } from '@vben-core/icons';
-import { cn, get } from '@vben-core/shared/utils';
+import { ChevronRight, IconifyIcon } from '@general-core/icons';
+import { cn, get } from '@general-core/shared/utils';
 
 import { TreeItem, TreeRoot } from 'reka-ui';
 

@@ -1,4 +1,4 @@
-export const useVbenForm = () => {};
+export const useGeneralForm = () => {};
 export const z = {};
-export type VbenFormSchema = any;
-export type VbenFormProps = any;
+export type GeneralFormSchema = any;
+export type GeneralFormProps = any;

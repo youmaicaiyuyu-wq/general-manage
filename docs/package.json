@@ -1,5 +1,5 @@
 {
-  "name": "@vben/docs",
+  "name": "@general/docs",
   "version": "5.5.9",
   "private": true,
   "scripts": {
@@ -14,11 +14,11 @@
     }
   },
   "dependencies": {
-    "@vben-core/shadcn-ui": "workspace:*",
-    "@vben/common-ui": "workspace:*",
-    "@vben/locales": "workspace:*",
-    "@vben/plugins": "workspace:*",
-    "@vben/styles": "workspace:*",
+    "@general-core/shadcn-ui": "workspace:*",
+    "@general/common-ui": "workspace:*",
+    "@general/locales": "workspace:*",
+    "@general/plugins": "workspace:*",
+    "@general/styles": "workspace:*",
     "ant-design-vue": "catalog:",
     "lucide-vue-next": "catalog:",
     "medium-zoom": "catalog:",
@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@nolebase/vitepress-plugin-git-changelog": "catalog:",
-    "@vben/vite-config": "workspace:*",
+    "@general/vite-config": "workspace:*",
     "@vite-pwa/vitepress": "catalog:",
     "vitepress": "catalog:",
     "vue": "catalog:"

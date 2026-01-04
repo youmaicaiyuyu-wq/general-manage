@@ -1,10 +1,10 @@
 import type {
   ComponentRecordType,
   GenerateMenuAndRoutesOptions,
-} from '@vben/types';
+} from '@general/types';
 
-import { generateAccessible } from '@vben/access';
-import { preferences } from '@vben/preferences';
+import { generateAccessible } from '@general/access';
+import { preferences } from '@general/preferences';
 
 import { message } from '#/adapter/tdesign';
 import { getAllMenusApi } from '#/api';

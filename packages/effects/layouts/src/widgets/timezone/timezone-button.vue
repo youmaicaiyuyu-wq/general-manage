@@ -1,16 +1,16 @@
 <script setup lang="ts">
 import { ref, unref } from 'vue';
 
-import { createIconifyIcon } from '@vben/icons';
-import { $t } from '@vben/locales';
-import { useTimezoneStore } from '@vben/stores';
+import { createIconifyIcon } from '@general/icons';
+import { $t } from '@general/locales';
+import { useTimezoneStore } from '@general/stores';
 
-import { useVbenModal } from '@vben-core/popup-ui';
+import { useGeneralModal } from '@general-core/popup-ui';
 import {
   RadioGroup,
   RadioGroupItem,
-  VbenIconButton,
-} from '@vben-core/shadcn-ui';
+  GeneralIconButton,
+} from '@general-core/shadcn-ui';
 
 const TimezoneIcon = createIconifyIcon('fluent-mdl2:world-clock');
 
@@ -25,7 +25,7 @@ const timezoneOptionsRef = ref<
   }[]
 >([]);
 
-const [Modal, modalApi] = useVbenModal({
+const [Modal, modalApi] = useGeneralModal({
   fullscreenButton: false,
   onConfirm: async () => {
     try {
@@ -54,13 +54,13 @@ const handleClick = () => {
 
 <template>
   <div>
-    <VbenIconButton
+    <GeneralIconButton
       :tooltip="$t('ui.widgets.timezone.setTimezone')"
       class="hover:animate-[shrink_0.3s_ease-in-out]"
       @click="handleClick"
     >
       <TimezoneIcon class="text-foreground size-4" />
-    </VbenIconButton>
+    </GeneralIconButton>
     <Modal :title="$t('ui.widgets.timezone.setTimezone')">
       <div class="timezone-container">
         <RadioGroup v-model="timezoneRef" class="flex flex-col gap-2">

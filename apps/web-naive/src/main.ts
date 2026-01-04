@@ -1,5 +1,5 @@
-import { initPreferences } from '@vben/preferences';
-import { unmountGlobalLoading } from '@vben/utils';
+import { initPreferences } from '@general/preferences';
+import { unmountGlobalLoading } from '@general/utils';
 
 import { overridesPreferences } from './preferences';
 
